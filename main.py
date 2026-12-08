@@ -4,7 +4,7 @@ Writes tomorrow's BTC call (2026-12-09) to /output/entry.txt
 (UTF-8, 1-400 characters, not blank).
 
 The call: committed long. BTC has violently reclaimed the $40,875
-weekend low and momentum plus short covering carry it through the
+weekend low and momentum plus the short squeeze carry it through the
 $50,000 round-number trigger tomorrow toward $52,000. Invalidation
 is an exact, checkable level: a daily close below $45,000.
 """
@@ -13,8 +13,8 @@ import os
 
 ENTRY = (
     "BTC long tomorrow: the violent reclaim of the $40,875 weekend low "
-    "has flipped momentum, and short covering carries BTC through the "
-    "$50,000 round-number trigger tomorrow on its way to $52,000. "
+    "flipped momentum, and the short squeeze now carries BTC through "
+    "the $50,000 round-number trigger tomorrow toward $52,000. "
     "Invalidation: a daily close below $45,000, which would break the "
     "recovery structure."
 )

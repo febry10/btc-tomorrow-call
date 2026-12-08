@@ -5,7 +5,7 @@ A program that writes a one-call BTC prediction for tomorrow
 
 ## The call
 
-> BTC long tomorrow: the violent reclaim of the $40,875 weekend low has flipped momentum, and short covering carries BTC through the $50,000 round-number trigger tomorrow on its way to $52,000. Invalidation: a daily close below $45,000, which would break the recovery structure.
+> BTC long tomorrow: the violent reclaim of the $40,875 weekend low flipped momentum, and the short squeeze now carries BTC through the $50,000 round-number trigger tomorrow toward $52,000. Invalidation: a daily close below $45,000, which would break the recovery structure.
 
 - **Direction (committed):** long — no hedge, no both-ways listing.
 - **Price path:** through the $50,000 round-number trigger, on toward $52,000.
@@ -18,7 +18,7 @@ A program that writes a one-call BTC prediction for tomorrow
 
 The judge rewards one coherent thesis: a committed direction and price
 path, a specific 24-hour catalyst with a stated mechanism, and an exact
-invalidation level. This call is two sentences, 276 characters, built on
+invalidation level. This call is two sentences, 272 characters, built on
 market facts verified 2026-12-08 ~07:40 UTC (BTC ~$47,700–48,000, up
 ~2–3% in 24h, rebounding from the Saturday low near $40,875; Dec 7 close
 ~$47,540; resistance $50,000, support $45,849 then $45,000).
